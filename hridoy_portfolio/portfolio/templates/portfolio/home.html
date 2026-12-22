@@ -1,0 +1,160 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hridoy Kumar Bala — Computer Science graduate interested in Data Science, AI, Machine Learning and software development.">
+  <title>Hridoy Kumar Bala | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <style>
+    /* Card hover: mouse rakhle card upore uthbe */
+    .skill-card,.project-card,.research-card,.note-box,.timeline-item,.cert-card,.activity-grid > div,.floating-card{
+      transition:translate .3s ease, box-shadow .3s ease, transform .3s ease, opacity .3s ease;
+    }
+    @media (hover:hover){
+      .skill-card:hover,.project-card:hover,.research-card:hover,.note-box:hover,.timeline-item:hover,.cert-card:hover,.activity-grid > div:hover,.floating-card:hover{
+        translate:0 -8px;
+        box-shadow:0 16px 35px rgba(0,0,0,.18);
+      }
+    }
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-mark">H</span> HRIDOY<span class="brand-dot">.</span></a>
+  <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav class="nav-links">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+    <a href="#research">Research</a><a href="#education">Education</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
+  </nav>
+</header>
+
+<main>
+<section class="hero section" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> OPEN TO OPPORTUNITIES · BANGLADESH</div>
+    <p class="intro-line">Hello, I'm</p>
+    <h1>Hridoy Kumar<br><span>Bala.</span></h1>
+    <h2>Computer Science Graduate <i>·</i> Aspiring Data Scientist</h2>
+    <p class="hero-description">I turn data into insights and ideas into intelligent solutions through machine learning, natural language processing, and software development.</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+      <a class="button button-ghost" href="#contact">Get in touch</a>
+    </div>
+    <div class="hero-meta"><span>📍 Khulna, Bangladesh</span><span>✦ AI · ML · Data Science</span></div>
+  </div>
+  <div class="hero-visual">
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+    <div class="photo-frame">
+      <img src="{% static 'images/hridoykumarbala.jpeg' %}" alt="Portrait of Hridoy Kumar Bala" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+      <div class="photo-placeholder"><span>HB</span><small>ADD YOUR PHOTO<br>static/images/hridoykumarbala.jpeg</small></div>
+    </div>
+
+    <div class="floating-card card-bottom"><span class="mini-icon blue">⌘</span><div><b>Research-driven</b><small>Curiosity into contribution</small></div></div>
+    <div class="floating-card card-top"><span class="mini-icon">✳</span><div><b>ML,Software Development</b><small>Building intelligent solutions</small></div></div>
+    <span class="visual-caption">BUILD · LEARN · DISCOVER</span>
+  </div>
+</section>
+
+<div class="ticker"><div>PYTHON <b>✳</b> MACHINE LEARNING <b>✳</b> NLP <b>✳</b> DATA SCIENCE <b>✳</b> DJANGO <b>✳</b> RESEARCH <b>✳</b> PYTHON <b>✳</b> MACHINE LEARNING <b>✳</b></div></div>
+
+<section class="section about-section" id="about">
+  <div class="section-heading"><span class="section-index">01 / ABOUT</span><h2>Curious mind.<br><span>Purposeful work.</span></h2></div>
+  <div class="about-content">
+    <p class="lead">I'm a Computer Science and Engineering graduate from North Western University, Khulna, Bangladesh, interested in using technology to solve meaningful problems.</p>
+    <p>My interests span Data Science, Artificial Intelligence, Machine Learning, and Natural Language Processing. Through academic and research projects, I have explored Bangla social media text classification and EEG-based epileptic seizure detection. I enjoy learning new tools, experimenting with ideas, and turning complex problems into practical solutions.</p>
+    <p>My goal is to grow as a Data Scientist and contribute to impactful, data-driven and AI-powered technologies.</p>
+    <div class="quick-facts"><div><strong>3.17/4.00</strong><span>B.Sc. CGPA</span></div><div><strong>110K+</strong><span>Annotated comments in research dataset</span></div><div><strong>2026</strong><span>Graduate</span></div></div>
+  </div>
+</section>
+
+<section class="section" id="skills">
+  <div class="section-heading"><span class="section-index">02 / TOOLKIT</span><h2>Skills & <span>technologies.</span></h2><p>A growing toolkit for building, analysing, and solving.</p></div>
+  <div class="skill-grid">
+    <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming</h3><div class="tags"><span>Python</span><span>C</span><span>C++</span><span>JavaScript</span><span>PHP</span><span>SQL</span></div></article>
+    <article class="skill-card"><div class="skill-icon">◈</div><h3>AI, ML & Data Science</h3><div class="tags"><span>Machine Learning</span><span>Deep Learning</span><span>TensorFlow</span><span>Keras</span><span>Scikit-learn</span><span>CNN</span><span>NLP</span><span>BERT</span><span>Transformers</span></div></article>
+    <article class="skill-card"><div class="skill-icon">⌘</div><h3>Web development</h3><div class="tags"><span>Django</span><span>Django REST Framework</span><span>REST API</span><span>HTML</span><span>CSS</span><span>Bootstrap</span></div></article>
+    <article class="skill-card"><div class="skill-icon">▤</div><h3>Data & tools</h3><div class="tags"><span>MySQL</span><span>SQLite</span><span>Git</span><span>GitHub</span><span>Jupyter</span><span>Google Colab</span><span>VS Code</span><span>Google Cloud</span></div></article>
+  </div>
+</section>
+
+<section class="section projects-section" id="projects">
+  <div class="section-heading"><span class="section-index">03 / SELECTED WORK</span><h2>Projects with a <span>purpose.</span></h2><p>A selection of academic and technical work. Add repository and demo links before publishing.</p></div>
+  <div class="project-list">
+    <article class="project-card"><div class="project-number">01</div><div class="project-body"><div class="project-top"><span class="project-type">NLP · RESEARCH</span><span class="project-year">2026</span></div><h3>Bangla Social Media Content Classification</h3><p>An NLP-based approach to classify Bangla social media content into Ethical Journalism, Yellow Journalism, and Neutral categories, supporting research into misleading and unethical journalism.</p><div class="tags"><span>Python</span><span>TF-IDF</span><span>Random Forest</span><span>NLP</span></div><div class="project-links"><a href="#research">Research details ↗</a><a href="https://github.com/Hridoy-kumar-bala/NLP-Yellow-journalism-bangla-social-media-comment-using-ML-and-DL-algorithm.git" aria-label="GitHub repository">GitHub ↗</a></div></div><div class="project-art art-nlp" style="padding:0; overflow:hidden;">
+  <img src="{% static 'images/bangla.png' %}" alt="Bangla NLP"
+       style="position:static; display:block; width:100%; height:100%; min-width:0; min-height:0; object-fit:contain; transform:none;">
+</div></article>
+    <article class="project-card"><div class="project-number">02</div><div class="project-body"><div class="project-top"><span class="project-type">THESIS · MACHINE LEARNING</span><span class="project-year">2025–26</span></div><h3>EEG-Based Epileptic Seizure Detection</h3><p>A thesis project exploring EEG signal feature extraction and machine learning techniques to distinguish seizure and non-seizure activity.</p><div class="tags"><span>Python</span><span>EEG</span><span>Feature Extraction</span><span>Machine Learning</span></div><div class="project-links"><a href="https://github.com/Hridoy-kumar-bala/-RAW-DATA-EEG-Signal-Analysis-for-Epileptic-Seizure-Detection-.git" aria-label="GitHub repository">GitHub ↗</a></div></div><div class="project-art art-nlp" style="padding:0; overflow:hidden;">
+  <img src="{% static 'images/eeg.png' %}" alt="Brain signal"
+       style="position:static; display:block; width:100%; height:100%; min-width:0; min-height:0; object-fit:contain; transform:none;">
+</div></article>
+    <article class="project-card"><div class="project-number">03</div><div class="project-body"><div class="project-top"><span class="project-type">SOFTWARE DEVELOPMENT</span><span class="project-year">2025</span></div><h3>Web & API Development</h3><p>Selected Django, REST API, and database-driven applications. Add your completed projects, screenshots, and working demos here.</p><div class="tags"><span>Django</span><span>DRF</span><span>Python</span><span>SQL</span></div><div class="project-links"><a href="https://github.com/Hridoy-kumar-bala/BloodBankSystem-Django" aria-label="GitHub repository">GitHub ↗</a></div></div><div class="project-art art-nlp" style="padding:0; overflow:hidden;">
+  <img src="{% static 'images/project.png' %}" alt="project"
+       style="position:static; display:block; width:100%; height:100%; min-width:0; min-height:0; object-fit:contain; transform:none;">
+</div></article>
+  </div>
+</section>
+
+<section class="section research-section" id="research">
+  <div class="section-heading"><span class="section-index">04 / RESEARCH</span><h2>Research & <span>publication.</span></h2></div>
+  <article class="research-card"><div class="research-badge">CONFERENCE PAPER · 2026</div><h3>An NLP-Based Approach to Classifying Social Media Content: Combating Yellow Journalism in Bangladesh</h3><p class="research-meta">5th IEEE SPICSCON 2026 <span>·</span> Paper ID: 730</p><p>Research exploring machine learning methods for classifying Bangla social media comments into Ethical Journalism, Yellow Journalism, and Neutral categories. The dataset contains more than 110,000 annotated comments collected from YouTube, Facebook, and news platforms.</p><div class="research-bottom"><div class="tags"><span>Bangla NLP</span><span>TF-IDF</span><span>Random Forest</span><span>Text Classification</span></div><a href="#" class="text-link">Add paper PDF link ↗</a></div></article>
+  <div class="note-box"><span>✦</span><p><b>Thesis research</b><br>EEG-based epileptic seizure detection using signal feature extraction and machine learning methods.</p></div>
+</section>
+
+<section class="section education-section" id="education">
+  <div class="section-heading"><span class="section-index">05 / BACKGROUND</span><h2>Education & <span>credentials.</span></h2></div>
+  <div class="timeline">
+    <article class="timeline-item"><span class="timeline-date">2022 — 2026</span><div><h3>B.Sc. in Computer Science and Engineering</h3><p class="timeline-place">North Western University · Khulna, Bangladesh</p><p>CGPA: <b>3.17 / 4.00</b></p></div></article>
+    <article class="timeline-item"><span class="timeline-date">2018 — 2021</span><div><h3>Higher Secondary Certificate (HSC)</h3><p class="timeline-place">Cantonment Public School & College · Khulna</p><p>Science</p></div></article>
+    <article class="timeline-item"><span class="timeline-date">2016 — 2018</span><div><h3>Secondary School Certificate (SSC)</h3><p class="timeline-place">RRF Secondary School · Khulna</p><p>Science</p></div></article>
+  </div>
+  <div class="cert-heading"><span class="section-index">CERTIFICATIONS</span></div>
+  <div class="cert-grid">
+    <article class="cert-card featured-cert"><span class="cert-symbol">✦</span><div><span class="cert-org">GOOGLE CLOUD · 15 AUG 2025</span><h3>Professional Machine Learning Engineer</h3><p>Google Cloud Certified</p></div></article>
+    <article class="cert-card"><span class="cert-symbol">⌘</span><div><span class="cert-org">KHULNA UNIVERSITY · 2025</span><h3>Python Programming and Data Science Basics</h3><p>80-hour training programme</p></div></article>
+    <article class="cert-card"><span class="cert-symbol">✧</span><div><span class="cert-org">ADDITIONAL</span><h3>Database Programming</h3><p>Skill certificate</p></div></article>
+    <article class="cert-card"><span class="cert-symbol">✧</span><div><span class="cert-org">ADDITIONAL</span><h3>Robotics Camp 2022</h3><p>Participation certificate</p></div></article>
+  </div>
+</section>
+
+<section class="section activities-section" id="activities">
+  <div class="section-heading"><span class="section-index">06 / BEYOND THE CLASSROOM</span><h2>Activities & <span>achievements.</span></h2></div>
+  <div class="activity-grid">
+    <div><span>2025</span><h3>NWU CSE Fest Datathon</h3><p>Participant</p></div>
+    <div><span>2025</span><h3>KUET CSE BitFest Datathon</h3><p>Participant</p></div>
+    <div><span>2024</span><h3>SynergyX Data Science Competition</h3><p>Participant</p></div>
+    <div><span>2022–23</span><h3>ICPC Online Preliminary</h3><p>Participant</p></div>
+    <div><span>2023</span><h3>NWU CSE Fest</h3><p>Volunteer</p></div>
+    <div><span>2022</span><h3>Youth Skill Development Institute</h3><p>Volunteer</p></div>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="section section-contact-inner"><div><span class="section-index">07 / CONTACT</span><h2>Have an idea?<br><span>Let's connect.</span></h2><p>I'm open to entry-level opportunities, research collaboration, graduate study connections, and meaningful technology projects.</p><a class="email-link" href="mailto:hridoykumarbala@gmail.com">hridoykumarbala@gmail.com</a>
+    <div class="social-links"><a href="https://github.com/Hridoy-kumar-bala" target="_blank" rel="noreferrer">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/hridoy-kumar-bala-9484a6250/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      </div></div>
+    <form class="contact-form" method="post">
+      {% csrf_token %}
+      {% if messages %}
+      {% for message in messages %}
+      <p class="form-message">{{ message }}</p>
+      {% endfor %}
+      {% endif %}
+      <label>Your name<input name="name" required placeholder="Enter your name"></label>
+      <label>Email address<input type="email" name="email" required placeholder="you@example.com"></label>
+      <label>Your message<textarea name="message" rows="4" required placeholder="Tell me about your idea..."></textarea></label>
+      <button class="button button-primary" type="submit">Send message <span>↗</span></button>
+      <small>Your message is saved securely in the website database. Email alerts work after Gmail SMTP setup.</small>
+    </form>
+  </div>
+</section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-mark">H</span> HRIDOY<span class="brand-dot">.</span></a><p>Designed with curiosity. Built with purpose.</p><a href="#home">Back to top ↑</a><small>© 2026 Hridoy Kumar Bala</small></footer>
+<script src="{% static 'js/main.js' %}"></script>
+</body></html>
